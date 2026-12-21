@@ -1,0 +1,32 @@
+{
+  "id": "painwheel",
+  "name": "Painwheel",
+  "isBase": false,
+  "variants": [
+    {
+      "id": "buzzkill",
+      "name": "Buzzkill",
+      "img": "assets/img/personajes/painwheel/buzzkill.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "firefly",
+      "name": "Firefly",
+      "img": "assets/img/personajes/painwheel/firefly.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "fly-trap",
+      "name": "Fly Trap",
+      "img": "assets/img/personajes/painwheel/fly-trap.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "neuromancer",
+      "name": "Neuromancer",
+      "img": "assets/img/personajes/painwheel/neuromancer.jpeg",
+      "tier": "set-general"
+    }
+  ],
+  "sets": []
+}

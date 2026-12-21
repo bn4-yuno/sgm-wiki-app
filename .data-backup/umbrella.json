@@ -1,0 +1,27 @@
+{
+  "id": "umbrella",
+  "name": "Umbrella",
+  "avatar": "assets/img/av/umbrella.jpg",
+  "sets": [
+    {
+      "id": "u1",
+      "img": "assets/img/sets/u1.jpg",
+      "cType": "set-general",
+      "tag": "🔴 Set General",
+      "title": "Set General",
+      "sub": "Para cualquier variante (Todos los modos)",
+      "desc": "Set general compatible con cualquier variante de Umbrella. Combina Perforación (50%), Precisión (50%) y Aumento de Medidor junto con el mayor ATQ% posible.",
+      "atqNote": true,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Cualquier variante"],
+      "modes": ["Brechas", "PP", "Reinos", "Historia"],
+      "stats": [
+        ["Aumento medidor", "+30%", 1],
+        ["Perforación", "+50%", 0],
+        ["Precisión", "+50%", 0],
+        ["Daño crít.", "+35%", 0]
+      ]
+    }
+  ]
+}

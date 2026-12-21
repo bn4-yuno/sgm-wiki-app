@@ -1,0 +1,133 @@
+{
+  "id": "parasoul",
+  "name": "Parasoul",
+  "isBase": true,
+  "avatar": "assets/img/av/parasoul.jpg",
+  "variants": [
+    {
+      "id": "bombshell",
+      "name": "Bombshell",
+      "img": "assets/img/personajes/parasoul/bombshell.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "p1"
+    },
+    {
+      "id": "heavy-reign",
+      "name": "Heavy Reign",
+      "img": "assets/img/personajes/parasoul/heavy-reign.jpeg",
+      "tier": "set-unico",
+      "recommendedSetId": "p2"
+    },
+    {
+      "id": "indomitable",
+      "name": "Indomitable",
+      "img": "assets/img/personajes/parasoul/indomitable.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "p1"
+    },
+    {
+      "id": "ivy-league",
+      "name": "Ivy League",
+      "img": "assets/img/personajes/parasoul/ivy-league.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "p1"
+    },
+    {
+      "id": "primed",
+      "name": "Primed",
+      "img": "assets/img/personajes/parasoul/primed.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "p1"
+    },
+    {
+      "id": "princess-pride",
+      "name": "Princess Pride",
+      "img": "assets/img/personajes/parasoul/princess-pride.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "p1"
+    },
+    {
+      "id": "shadow-ops",
+      "name": "Shadow Ops",
+      "img": "assets/img/personajes/parasoul/shadow-ops.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "p1"
+    },
+    {
+      "id": "sheltered",
+      "name": "Sheltered",
+      "img": "assets/img/personajes/parasoul/sheltered.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "p1"
+    },
+    {
+      "id": "summer-salt",
+      "name": "Summer Salt",
+      "img": "assets/img/personajes/parasoul/summer-salt.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "p1"
+    }
+  ],
+  "sets": [
+    {
+      "id": "p1",
+      "img": "assets/img/sets/p1.jpg",
+      "cType": "set-general",
+      "tag": "🔴 Set General",
+      "title": "Set General",
+      "sub": "Para cualquier variante (Todos los modos)",
+      "desc": "El set base para cualquier Parasoul. Se centra en alto ATQ%, Perforación (48%) y Recarga Especial (−50%), aprovechando su maestría sin saturar Tasa Crítica.",
+      "atqNote": true,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Cualquier variante"],
+      "modes": ["Brechas", "PP", "Reinos", "Historia"],
+      "stats": [
+        ["Daño crít.", "+104%", 1],
+        ["Perforación", "+48%", 0],
+        ["Recarga especial", "−50%", 0],
+        ["Tasa crít.", "+20%", 0]
+      ]
+    },
+    {
+      "id": "p2",
+      "img": "assets/img/sets/p2.jpg",
+      "cType": "set-unico",
+      "tag": "🟡 Set Único",
+      "title": "Set Único · Bonita Barra y Reino Pesado",
+      "sub": "Set de Tasa Crítica al tope",
+      "desc": "Este set con Tasa Crítica alta sirve únicamente para Bonita Barra y Reino Pesado, variantes que requieren críticos constantes para detonar todo su potencial.",
+      "atqNote": true,
+      "elements": ["Oscuridad", "Fuego"],
+      "rarities": ["Oro", "Plata"],
+      "variants": ["Bonita Barra", "Reino Pesado"],
+      "modes": ["Brechas", "PP", "Reinos"],
+      "stats": [
+        ["Tasa crít.", "+100%", 1],
+        ["Perforación", "+48%", 0],
+        ["Recarga especial", "−50%", 0],
+        ["Daño crít.", "+68%", 0]
+      ]
+    },
+    {
+      "id": "p3",
+      "img": "assets/img/sets/p3.jpg",
+      "cType": "set-especifico",
+      "tag": "⚫ Función Específica",
+      "title": "Set Defensivo (ATQ + PV)",
+      "sub": "Exclusivo Brechas · BB rápido y Anti-Reflejo",
+      "desc": "Exclusivo para el modo Brechas. Combina ATQ% y PV% con 90% de Aumento de Medidor para cargar Blockbusters rápido y tanquear el daño por reflejo.",
+      "atqNote": false,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Anti-Reflejo / Brechas"],
+      "modes": ["Brechas"],
+      "stats": [
+        ["Aumento medidor", "+90%", 1],
+        ["Recarga especial", "−50%", 0],
+        ["Perforación", "+30%", 0],
+        ["Precisión", "+12%", 0]
+      ]
+    }
+  ]
+}

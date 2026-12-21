@@ -1,0 +1,67 @@
+{
+  "id": "filia",
+  "name": "Filia",
+  "avatar": "assets/img/av/filia.jpg",
+  "sets": [
+    {
+      "id": "f1",
+      "img": "assets/img/sets/f1.jpg",
+      "cType": "set-general",
+      "tag": "🔴 Set General",
+      "title": "Set General",
+      "sub": "Para cualquier variante (Todos los modos)",
+      "desc": "Base universal para cualquier Filia. Combina alto ATQ%, Perforación (50%), Precisión (50%), Recarga Especial y Aumento de Medidor (45%).",
+      "atqNote": true,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Cualquier variante"],
+      "modes": ["Brechas", "PP", "Reinos", "Historia"],
+      "stats": [
+        ["Aumento medidor", "+45%", 1],
+        ["Perforación", "+50%", 0],
+        ["Precisión", "+50%", 0],
+        ["Daño crít.", "+35%", 0]
+      ]
+    },
+    {
+      "id": "f2",
+      "img": "assets/img/sets/f2.jpg",
+      "cType": "set-unico",
+      "tag": "🟡 Set Único",
+      "title": "Set Único · Rayo Azul o Caballerosa",
+      "sub": "Enfocado en ATQ% y Daño Crítico",
+      "desc": "Set exclusivo para Rayo Azul o Caballerosa. Aprovecha sus habilidades garantizando un altísimo Daño Crítico (+98%) y ATQ% con 50% de Perforación.",
+      "atqNote": true,
+      "elements": ["Agua", "Aire"],
+      "rarities": ["Diamante"],
+      "variants": ["Rayo Azul", "Caballerosa"],
+      "modes": ["Brechas", "PP", "Reinos"],
+      "stats": [
+        ["Daño crít.", "+98%", 1],
+        ["Perforación", "+50%", 0],
+        ["Recarga especial", "−27%", 0],
+        ["Precisión", "+24%", 0]
+      ]
+    },
+    {
+      "id": "f3",
+      "img": "assets/img/sets/f3.jpg",
+      "cType": "set-especifico",
+      "tag": "⚫ Función Específica",
+      "title": "Set Ligero",
+      "sub": "Doble Blockbuster de Carga Rápida",
+      "desc": "Parecido al Set General en estadísticas, pero armado con dos Blockbusters de carga rápida y +57% de Aumento de Medidor para rotar definitivos sin pausa en Brechas.",
+      "atqNote": false,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Rotación BB / Brechas"],
+      "modes": ["Brechas"],
+      "stats": [
+        ["Aumento medidor", "+57%", 1],
+        ["Perforación", "+50%", 0],
+        ["Precisión", "+39%", 0],
+        ["Recarga especial", "−30%", 0]
+      ]
+    }
+  ]
+}

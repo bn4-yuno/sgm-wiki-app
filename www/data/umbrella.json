@@ -1,0 +1,51 @@
+{
+  "id": "umbrella",
+  "name": "Umbrella",
+  "isBase": true,
+  "avatar": "assets/img/av/umbrella.jpg",
+  "variants": [
+    {
+      "id": "death-wish",
+      "name": "Death Wish",
+      "img": "assets/img/personajes/umbrella/death-wish.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "u1"
+    },
+    {
+      "id": "raining-champ",
+      "name": "Raining Champ",
+      "img": "assets/img/personajes/umbrella/raining-champ.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "u1"
+    },
+    {
+      "id": "rose-tinted",
+      "name": "Rose-Tinted",
+      "img": "assets/img/personajes/umbrella/rose-tinted.jpeg",
+      "tier": "set-general",
+      "recommendedSetId": "u1"
+    }
+  ],
+  "sets": [
+    {
+      "id": "u1",
+      "img": "assets/img/sets/u1.jpg",
+      "cType": "set-general",
+      "tag": "🔴 Set General",
+      "title": "Set General",
+      "sub": "Para cualquier variante (Todos los modos)",
+      "desc": "Set general compatible con cualquier variante de Umbrella. Combina Perforación (50%), Precisión (50%) y Aumento de Medidor junto con el mayor ATQ% posible.",
+      "atqNote": true,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Cualquier variante"],
+      "modes": ["Brechas", "PP", "Reinos", "Historia"],
+      "stats": [
+        ["Aumento medidor", "+30%", 1],
+        ["Perforación", "+50%", 0],
+        ["Precisión", "+50%", 0],
+        ["Daño crít.", "+35%", 0]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "appId": "com.bn4yuno.sgmwiki",
+  "appName": "Skullgirls Guía",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#08050d"
+  }
+}

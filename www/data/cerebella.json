@@ -1,0 +1,14 @@
+{
+  "id": "cerebella",
+  "name": "Cerebella",
+  "isBase": false,
+  "variants": [
+    {
+      "id": "harlequin",
+      "name": "Harlequin",
+      "img": "assets/img/personajes/cerebella/harlequin.jpeg",
+      "tier": "set-general"
+    }
+  ],
+  "sets": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "parasoul",
+  "name": "Parasoul",
+  "avatar": "assets/img/av/parasoul.jpg",
+  "sets": [
+    {
+      "id": "p1",
+      "img": "assets/img/sets/p1.jpg",
+      "cType": "set-general",
+      "tag": "🔴 Set General",
+      "title": "Set General",
+      "sub": "Para cualquier variante (Todos los modos)",
+      "desc": "El set base para cualquier Parasoul. Se centra en alto ATQ%, Perforación (48%) y Recarga Especial (−50%), aprovechando su maestría sin saturar Tasa Crítica.",
+      "atqNote": true,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Cualquier variante"],
+      "modes": ["Brechas", "PP", "Reinos", "Historia"],
+      "stats": [
+        ["Daño crít.", "+104%", 1],
+        ["Perforación", "+48%", 0],
+        ["Recarga especial", "−50%", 0],
+        ["Tasa crít.", "+20%", 0]
+      ]
+    },
+    {
+      "id": "p2",
+      "img": "assets/img/sets/p2.jpg",
+      "cType": "set-unico",
+      "tag": "🟡 Set Único",
+      "title": "Set Único · Bonita Barra y Reino Pesado",
+      "sub": "Set de Tasa Crítica al tope",
+      "desc": "Este set con Tasa Crítica alta sirve únicamente para Bonita Barra y Reino Pesado, variantes que requieren críticos constantes para detonar todo su potencial.",
+      "atqNote": true,
+      "elements": ["Oscuridad", "Fuego"],
+      "rarities": ["Oro", "Plata"],
+      "variants": ["Bonita Barra", "Reino Pesado"],
+      "modes": ["Brechas", "PP", "Reinos"],
+      "stats": [
+        ["Tasa crít.", "+100%", 1],
+        ["Perforación", "+48%", 0],
+        ["Recarga especial", "−50%", 0],
+        ["Daño crít.", "+68%", 0]
+      ]
+    },
+    {
+      "id": "p3",
+      "img": "assets/img/sets/p3.jpg",
+      "cType": "set-especifico",
+      "tag": "⚫ Función Específica",
+      "title": "Set Defensivo (ATQ + PV)",
+      "sub": "Exclusivo Brechas · BB rápido y Anti-Reflejo",
+      "desc": "Exclusivo para el modo Brechas. Combina ATQ% y PV% con 90% de Aumento de Medidor para cargar Blockbusters rápido y tanquear el daño por reflejo.",
+      "atqNote": false,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Anti-Reflejo / Brechas"],
+      "modes": ["Brechas"],
+      "stats": [
+        ["Aumento medidor", "+90%", 1],
+        ["Recarga especial", "−50%", 0],
+        ["Perforación", "+30%", 0],
+        ["Precisión", "+12%", 0]
+      ]
+    }
+  ]
+}

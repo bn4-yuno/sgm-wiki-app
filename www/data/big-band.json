@@ -1,0 +1,14 @@
+{
+  "id": "big-band",
+  "name": "Big Band",
+  "isBase": false,
+  "variants": [
+    {
+      "id": "beat-box",
+      "name": "Beat Box",
+      "img": "assets/img/personajes/big-band/beat-box.jpeg",
+      "tier": "set-general"
+    }
+  ],
+  "sets": []
+}

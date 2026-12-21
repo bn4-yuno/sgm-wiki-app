@@ -1,0 +1,20 @@
+{
+  "id": "valentine",
+  "name": "Valentine",
+  "isBase": false,
+  "variants": [
+    {
+      "id": "last-hope",
+      "name": "Last Hope",
+      "img": "assets/img/personajes/valentine/last-hope.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "seraph-soldier",
+      "name": "Seraph Soldier",
+      "img": "assets/img/personajes/valentine/seraph-soldier.jpeg",
+      "tier": "set-general"
+    }
+  ],
+  "sets": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "eliza",
+  "name": "Eliza",
+  "avatar": "assets/img/av/eliza.jpg",
+  "sets": [
+    {
+      "id": "e1",
+      "img": "assets/img/sets/e1.jpg",
+      "cType": "set-general",
+      "tag": "🔴 Set General",
+      "title": "Set General",
+      "sub": "Para cualquier variante (Todos los modos)",
+      "desc": "Sirve para todas las variantes de Eliza en cualquier modo. Lleva alto ATQ%, Perforación (45%), Precisión (50%) y Recarga Especial (−50%) sin golpes críticos.",
+      "atqNote": true,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Cualquier variante"],
+      "modes": ["Brechas", "PP", "Reinos", "Historia"],
+      "stats": [
+        ["Recarga especial", "−50%", 1],
+        ["Precisión", "+50%", 0],
+        ["Perforación", "+45%", 0]
+      ]
+    },
+    {
+      "id": "e2",
+      "img": "assets/img/sets/e2.jpg",
+      "cType": "set-unico",
+      "tag": "🟡 Set Único",
+      "title": "Set Único · Diva Modificada",
+      "sub": "Con movimiento de Regeneración",
+      "desc": "Mantiene la misma base estadística del Set General (ATQ%, Perforación, Precisión y Recarga), pero incluye en su repertorio el movimiento especial de regeneración.",
+      "atqNote": true,
+      "elements": ["Luz"],
+      "rarities": ["Oro"],
+      "variants": ["Diva Modificada"],
+      "modes": ["Brechas", "PP"],
+      "stats": [
+        ["Precisión", "+50%", 1],
+        ["Perforación", "+48%", 0],
+        ["Recarga especial", "−42%", 0]
+      ]
+    },
+    {
+      "id": "e3",
+      "img": "assets/img/sets/e3.jpg",
+      "cType": "set-especifico",
+      "tag": "⚫ Función Específica",
+      "title": "Set de Relevos",
+      "sub": "Doble Relevo + Agarre (Control en Brechas)",
+      "desc": "Lleva dos movimientos de relevo forzado (Outtake) y un agarre con −50% de recarga. Se usa específicamente para forzar a salir a una variante rival en concreto y aplicarle Maldición (Hex).",
+      "atqNote": false,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Control / Relevos"],
+      "modes": ["Brechas"],
+      "stats": [
+        ["Recarga especial", "−50%", 1],
+        ["Precisión", "+47%", 0],
+        ["Perforación", "+42%", 0],
+        ["Daño crít.", "+25%", 0]
+      ]
+    }
+  ]
+}

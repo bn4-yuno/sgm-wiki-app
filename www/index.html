@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08050d">
+  <title>✯Skullgirls guía✯ · Sets y Stats para Brechas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="intro" id="intro" role="presentation">
+    <span class="intro-t">Guía creada por</span>
+    <div class="intro-card">
+      <img id="logo" src="assets/img/logo.jpg" width="900" height="394" alt="Tarjeta de jugador: BN4 YUNO, nivel 80, Diamante 1">
+    </div>
+    <small>Toca en cualquier lugar para entrar a la guía</small>
+  </div>
+
+  <header class="studio-topbar" aria-label="Cabecera de estudio">
+    <div class="topbar-inner">
+      <a href="#hero" class="brand-lockup">
+        <img class="topbar-logo" src="assets/img/logo.jpg" width="900" height="394" alt="Logo BN4 YUNO">
+        <span class="brand-meta">
+          <strong>SGM // WIKI</strong>
+          <small>BN4 YUNO · OFFLINE</small>
+        </span>
+      </a>
+      <nav class="studio-nav" aria-label="Índice rápido">
+        <a href="#hero" class="studio-nav-link"><span>00</span> Portada</a>
+        <a href="#pickNav" class="studio-nav-link"><span>01</span> Personajes</a>
+        <a href="#tab-tierlist" class="studio-nav-link" onclick="document.getElementById('tab-tierlist').click()"><span>02</span> Tier List</a>
+        <a href="#glosario" class="studio-nav-link"><span>03</span> Glosario</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <header class="hero" id="hero">
+      <div class="hero-layers" aria-hidden="true">
+        <div class="hero-layer layer-glow" data-depth="0.16"></div>
+        <div class="hero-layer layer-grid" data-depth="0.28"></div>
+        <div class="hero-layer layer-shards" data-depth="0.46">
+          <span class="shard s1"></span>
+          <span class="shard s2"></span>
+          <span class="shard s3"></span>
+          <span class="shard s4"></span>
+        </div>
+      </div>
+
+      <div class="hero-layout hero-content" data-depth="-0.08">
+        <div class="hero-main">
+          <div class="editorial-kicker hero-reveal" style="--d:0ms">
+            <span>ARCHIVE // SGM-17</span>
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span>OFFLINE EDITION</span>
+          </div>
+          <div class="hero-title-row hero-reveal" style="--d:70ms">
+            <svg class="gem" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 58C10 40 4 28 4 20 4 11 11 5 19 5c5 0 10 3 13 8 3-5 8-8 13-8 8 0 15 6 15 15 0 8-6 20-28 38z" fill="#e6194b" stroke="#f5b82e" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M16 14c-4 1-7 5-7 10" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+            <h1>✯Skullgirls guía✯</h1>
+          </div>
+          <p class="hero-reveal" style="--d:140ms">Guía especializada de sets y estadísticas 100% offline. Elige a tu personaje, identifica el código de color de cada configuración y optimiza tus variantes.</p>
+          <div class="legend hero-reveal" style="--d:210ms" aria-label="Código de colores de sets">
+            <span class="leg-pill red">🔴 Set General (Cualquier variante / Todos los modos)</span>
+            <span class="leg-pill gold">🟡 Set Único (Exclusivo de variante)</span>
+            <span class="leg-pill black">⚫ Función Específica (Utilidad / Brechas)</span>
+          </div>
+        </div>
+
+        <aside class="hero-index-rail hero-reveal" style="--d:260ms" aria-label="Índice editorial de secciones">
+          <div class="rail-head">ÍNDICE DE ARCHIVO</div>
+          <a href="#pickNav" class="rail-item">
+            <span class="rail-num">01</span>
+            <span class="rail-copy"><strong>Sets por Personaje</strong><small>17 luchadores · 56 cartas · 16 sets</small></span>
+          </a>
+          <a href="#tab-tierlist" class="rail-item" onclick="document.getElementById('tab-tierlist').click()">
+            <span class="rail-num">02</span>
+            <span class="rail-copy"><strong>Tier List de Variantes</strong><small>56 cartas por jerarquía de tier</small></span>
+          </a>
+          <a href="#glosario" class="rail-item">
+            <span class="rail-num">03</span>
+            <span class="rail-copy"><strong>Glosario y Reglas</strong><small>ATQ%, Perfo 42–50%, Recarga</small></span>
+          </a>
+        </aside>
+      </div>
+      <div class="rule hero-reveal" style="--d:320ms" aria-hidden="true">💀</div>
+    </header>
+
+    <div class="view-tabs" role="tablist" aria-label="Secciones de la guía">
+      <button class="tab-btn" id="tab-sets" role="tab" aria-selected="true" data-view="sets">🎭 Sets por Personaje</button>
+      <button class="tab-btn" id="tab-tierlist" role="tab" aria-selected="false" data-view="tierlist">🏆 Tier List</button>
+    </div>
+
+    <section class="filters-bar" aria-label="Buscador y filtros">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔎</span>
+        <input type="search" id="searchInput" placeholder="Buscar personaje, variante, stat o movimiento..." autocomplete="off" aria-label="Buscar en la guía">
+      </div>
+      <div class="filter-controls">
+        <label class="filter-field">
+          <span>Elemento</span>
+          <select id="filterElement" aria-label="Filtrar por elemento">
+            <option value="all">Todos</option>
+            <option value="Luz">☀️ Luz</option>
+            <option value="Oscuridad">🌑 Oscuridad</option>
+            <option value="Fuego">🔥 Fuego</option>
+            <option value="Agua">💧 Agua</option>
+            <option value="Aire">🌪️ Aire</option>
+            <option value="Neutral">⭐ Neutral</option>
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>Rareza</span>
+          <select id="filterRarity" aria-label="Filtrar por rareza">
+            <option value="all">Todas</option>
+            <option value="Diamante">💎 Diamante</option>
+            <option value="Oro">🥇 Oro</option>
+            <option value="Plata">🥈 Plata</option>
+            <option value="Bronce">🥉 Bronce</option>
+          </select>
+        </label>
+        <label class="filter-toggle">
+          <input type="checkbox" id="includeUniversal" checked>
+          <span>Incluir Sets Universales</span>
+        </label>
+        <button type="button" id="resetFilters" class="reset-btn">Limpiar</button>
+      </div>
+      <div class="filter-status" id="filterStatus" aria-live="polite"></div>
+    </section>
+
+    <nav class="pick" id="pickNav" aria-label="Elegir personaje">
+      <div class="pick-row" id="pick"></div>
+    </nav>
+
+    <details id="glosario">
+      <summary>¿Cómo leer las estadísticas y colores de los sets?</summary>
+      <div class="gl">
+        <div><b>ATQ %:</b> aumenta el daño base de todos tus golpes, especiales y Blockbusters. Priorízalo al máximo en sets Generales y Únicos.</div>
+        <div><b>Perforación (42% a 50%):</b> ignora la defensa y armadura del rival. El tope del juego es 50%.</div>
+        <div><b>Recarga especial (~45% mín.):</b> con un % negativo, tus movimientos especiales se recargan mucho más rápido.</div>
+        <div><b>Precisión:</b> ayuda a que tus efectos se activen ignorando la Resistencia del oponente (ideal hasta 50%).</div>
+        <div><b>Tasa y Daño crít.:</b> probabilidad de conectar críticos y el daño adicional que infligen (solo en variantes que lo requieren).</div>
+        <div><b>Recarga de relevo:</b> reduce el tiempo de espera para cambiar de luchador o forzar relevos con Outtake.</div>
+        <div class="tip">💡 Recuerda: Los números en verde muestran los bonus clave de la captura y el recuadro con borde dorado marca el enfoque distintivo del set.</div>
+      </div>
+    </details>
+
+    <section id="rosterEntry" class="roster-entry" aria-label="Entrada de personajes disponibles"></section>
+    <section id="charIntroPanel" class="char-intro-panel" hidden aria-live="polite"></section>
+
+    <main id="main" aria-live="polite"></main>
+    <section id="tierlistView" class="tierlist-view" hidden aria-live="polite"></section>
+
+    <section class="bottom-notice">
+      <h3>📋 Notas Clave y Reglas de Optimización</h3>
+      <div class="bottom-notice-grid">
+        <div>
+          <b>⚡ Enfoque principal (Brechas):</b> Diseñado para el modo Brechas. Los <span class="hl-red">Sets Generales (Rojos)</span> son todoterreno y rinden excelente en cualquier otro modo (PP, Reinos, Historia).
+        </div>
+        <div>
+          <b>📊 Regla de Estadísticas:</b> En sets Generales y Únicos busca el mayor <b>ATQ%</b> posible. Mantén la <b>Perforación entre 42% y 50%</b>, y la <b>Recarga Especial en un mínimo de ~45%</b>.
+        </div>
+      </div>
+    </section>
+
+    <footer>✯Skullgirls guía✯ · Creada por BN4 YUNO para la comunidad de Skullgirls Mobile.</footer>
+  </div>
+
+  <dialog id="detailDialog" class="detail-dialog" aria-label="Detalle de variante o set">
+    <div class="detail-backdrop" id="detailBackdrop"></div>
+    <div class="detail-shell">
+      <button class="x" id="detailClose" aria-label="Cerrar detalle">✕</button>
+      <article class="detail-sheet" id="detailSheet">
+        <div class="detail-media" id="detailMedia" hidden>
+          <img id="detailImg" alt="">
+          <span class="detail-zoom-hint">🔍 Toca la captura para acercar / alejar</span>
+        </div>
+        <div class="detail-body" id="detailBody"></div>
+      </article>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

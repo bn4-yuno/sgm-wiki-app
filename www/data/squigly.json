@@ -1,0 +1,45 @@
+{
+  "id": "squigly",
+  "name": "Squigly",
+  "isBase": true,
+  "avatar": "assets/img/av/squigly.jpg",
+  "variants": [
+    {
+      "id": "plot-twisted",
+      "name": "Plot Twisted",
+      "img": "assets/img/personajes/squigly/plot-twisted.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "stage-fright",
+      "name": "Stage Fright",
+      "img": "assets/img/personajes/squigly/stage-fright.jpeg",
+      "tier": "set-unico",
+      "element": "Fuego",
+      "rarity": "Oro",
+      "recommendedSetId": "s1"
+    }
+  ],
+  "sets": [
+    {
+      "id": "s1",
+      "img": "assets/img/sets/s1.jpg",
+      "cType": "set-unico",
+      "tag": "🟡 Set Único",
+      "title": "Set Único · Pánico Escénico",
+      "sub": "Exclusivo para Pánico Escénico (Brechas)",
+      "desc": "Configuración exclusiva de Pánico Escénico diseñada para Brechas, enfocada en Aumento de Medidor (+81%) y Precisión (50%) para asegurar sus efectos y cerrar seguro.",
+      "atqNote": true,
+      "elements": ["Fuego"],
+      "rarities": ["Oro"],
+      "variants": ["Pánico Escénico"],
+      "modes": ["Brechas"],
+      "stats": [
+        ["Aumento medidor", "+81%", 1],
+        ["Bloqueo", "+93%", 0],
+        ["Precisión", "+50%", 0],
+        ["Perforación", "+27%", 0]
+      ]
+    }
+  ]
+}

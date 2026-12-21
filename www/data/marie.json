@@ -1,0 +1,32 @@
+{
+  "id": "marie",
+  "name": "Marie",
+  "isBase": false,
+  "variants": [
+    {
+      "id": "gravedigger",
+      "name": "Gravedigger",
+      "img": "assets/img/personajes/marie/gravedigger.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "heartless",
+      "name": "Heartless",
+      "img": "assets/img/personajes/marie/heartless.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "maid-of-honor",
+      "name": "Maid of Honor",
+      "img": "assets/img/personajes/marie/maid-of-honor.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "megalomaniac",
+      "name": "Megalomaniac",
+      "img": "assets/img/personajes/marie/megalomaniac.jpeg",
+      "tier": "set-general"
+    }
+  ],
+  "sets": []
+}

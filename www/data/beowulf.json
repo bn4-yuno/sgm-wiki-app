@@ -1,0 +1,26 @@
+{
+  "id": "beowulf",
+  "name": "Beowulf",
+  "isBase": false,
+  "variants": [
+    {
+      "id": "beast-king",
+      "name": "Beast King",
+      "img": "assets/img/personajes/beowulf/beast-king.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "dark-might",
+      "name": "Dark Might",
+      "img": "assets/img/personajes/beowulf/dark-might.jpeg",
+      "tier": "set-general"
+    },
+    {
+      "id": "ogre-achiever",
+      "name": "Ogre Achiever",
+      "img": "assets/img/personajes/beowulf/ogre-achiever.jpeg",
+      "tier": "set-general"
+    }
+  ],
+  "sets": []
+}

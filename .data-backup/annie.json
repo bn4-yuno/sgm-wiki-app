@@ -1,0 +1,67 @@
+{
+  "id": "annie",
+  "name": "Annie",
+  "avatar": "assets/img/av/annie.jpg",
+  "sets": [
+    {
+      "id": "a3",
+      "img": "assets/img/sets/a3.jpg",
+      "cType": "set-general",
+      "tag": "🔴 Set General",
+      "title": "Set General",
+      "sub": "Para cualquier variante (Todos los modos)",
+      "desc": "Configuración universal con Tasa Crítica que funciona en cualquier variante de Annie y en todos los modos de juego (Brechas, PP, Reinos e Historia).",
+      "atqNote": true,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Cualquier variante"],
+      "modes": ["Brechas", "PP", "Reinos", "Historia"],
+      "stats": [
+        ["Tasa crít.", "+100%", 1],
+        ["Perforación", "+42%", 0],
+        ["Recarga especial", "−35%", 0],
+        ["Daño crít.", "+68%", 0]
+      ]
+    },
+    {
+      "id": "a1",
+      "img": "assets/img/sets/a1.jpg",
+      "cType": "set-unico",
+      "tag": "🟡 Set Único",
+      "title": "Set Único · Brillo de Estrellas",
+      "sub": "Solo ATQ%, Daño Crítico y Recarga",
+      "desc": "Exclusivo para Brillo de Estrellas. Como gana Precisión permanente, se enfoca en maximizar el ATQ%, el Daño Crítico y la Recarga Especial sin depender de Tasa Crítica.",
+      "atqNote": true,
+      "elements": ["Luz"],
+      "rarities": ["Diamante"],
+      "variants": ["Brillo de Estrellas"],
+      "modes": ["Brechas", "PP", "Reinos"],
+      "stats": [
+        ["Daño crít.", "+116%", 1],
+        ["Perforación", "+45%", 0],
+        ["Recarga especial", "−42%", 0],
+        ["Tasa crít.", "+20%", 0]
+      ]
+    },
+    {
+      "id": "a2",
+      "img": "assets/img/sets/a2.jpg",
+      "cType": "set-unico",
+      "tag": "🟡 Set Único",
+      "title": "Set Único · Conexión Espiritual",
+      "sub": "Con Relevo Forzado (Outtake)",
+      "desc": "Casi idéntico al set de Brillo en estadísticas (priorizando alto ATQ%, Daño Crítico, Perforación y Recarga), pero incorpora el relevo forzado que ella necesita para su habilidad.",
+      "atqNote": true,
+      "elements": ["Luz", "Aire"],
+      "rarities": ["Oro", "Diamante"],
+      "variants": ["Conexión Espiritual"],
+      "modes": ["Brechas"],
+      "stats": [
+        ["Recarga especial", "−48%", 1],
+        ["Daño crít.", "+104%", 0],
+        ["Perforación", "+42%", 0],
+        ["Aumento medidor", "+9%", 0]
+      ]
+    }
+  ]
+}

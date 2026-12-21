@@ -1,0 +1,26 @@
+{
+  "id": "fukua",
+  "name": "Fukua",
+  "avatar": "assets/img/av/fukua.jpg",
+  "sets": [
+    {
+      "id": "k1",
+      "img": "assets/img/sets/k1.jpg",
+      "cType": "set-general",
+      "tag": "🔴 Set General",
+      "title": "Set General",
+      "sub": "Para cualquier variante (Todos los modos)",
+      "desc": "Set general todoterreno que funciona en cualquier variante de Fukua tanto en Brechas como en PP o Reinos. Lleva al tope Perforación (50%), Precisión (50%) y Recarga (−50%).",
+      "atqNote": true,
+      "elements": ["Todos"],
+      "rarities": ["Todas"],
+      "variants": ["Cualquier variante"],
+      "modes": ["Brechas", "PP", "Reinos", "Historia"],
+      "stats": [
+        ["Recarga especial", "−50%", 1],
+        ["Perforación", "+50%", 0],
+        ["Precisión", "+50%", 0]
+      ]
+    }
+  ]
+}
