@@ -1,187 +1,256 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#08050d">
-  <title>✯Skullgirls guía✯ · Sets y Stats para Brechas</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#06080F">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
+  <title>GUÍA✯SGM v2.0</title>
+  <link rel="icon" type="image/jpeg" href="./assets/img/logo.jpg">
+  <link rel="apple-touch-icon" href="./assets/img/logo.jpg">
+  <link rel="stylesheet" href="./css/app.css">
 </head>
-<body>
-  <div class="intro" id="intro" role="presentation">
-    <span class="intro-t">Guía creada por</span>
-    <div class="intro-card">
-      <img id="logo" src="assets/img/logo.jpg" width="900" height="394" alt="Tarjeta de jugador: BN4 YUNO, nivel 80, Diamante 1">
+<body data-vista="inicio">
+  <!-- Fondo negro con partículas reactivas al toque -->
+  <canvas id="fondo-particulas" aria-hidden="true"></canvas>
+
+  <!-- Núcleo / Planeta Tierra Fracturado + 2 Órbitas en X (8 satélites 3D) -->
+  <div id="escena" aria-hidden="true">
+    <div class="plano" data-p="6"><div class="capa halo"></div></div>
+    <div class="plano" data-p="12">
+      <svg class="capa reticula" viewBox="-100 -100 200 200">
+        <circle r="96"/>
+        <circle r="76" stroke-dasharray="1 5"/>
+        <circle r="54" stroke-dasharray="3 3" opacity="0.45"/>
+        <path d="M-99 0H-78M78 0H99M0-99V-78M0 78V99"/>
+      </svg>
     </div>
-    <small>Toca en cualquier lugar para entrar a la guía</small>
+    <div class="plano" data-p="18"><div class="capa orbita ox1"></div></div>
+    <div class="plano" data-p="18"><div class="capa orbita ox2"></div></div>
+    <div class="plano" data-p="24" style="z-index:2">
+      <div class="capa planeta">
+        <div class="superficie"></div>
+        <div class="refraccion"></div>
+        <svg class="grietas" viewBox="-50 -50 100 100">
+          <path d="M-8-49 2-28-9-12 5 3-2 19 11 31 6 49M5 3 24-4 33-19 47-16M-9-12-27-7-34 9-48 13"/>
+        </svg>
+      </div>
+    </div>
+    <div class="capa satelites" id="satelites-orbita"></div>
+    <div class="plano" data-p="38"><div class="capa esquirlas"><b></b><b></b><b></b><b></b><b></b></div></div>
   </div>
 
-  <header class="studio-topbar" aria-label="Cabecera de estudio">
-    <div class="topbar-inner">
-      <a href="#hero" class="brand-lockup">
-        <img class="topbar-logo" src="assets/img/logo.jpg" width="900" height="394" alt="Logo BN4 YUNO">
-        <span class="brand-meta">
-          <strong>SGM // WIKI</strong>
-          <small>BN4 YUNO · OFFLINE</small>
-        </span>
-      </a>
-      <nav class="studio-nav" aria-label="Índice rápido">
-        <a href="#hero" class="studio-nav-link"><span>00</span> Portada</a>
-        <a href="#pickNav" class="studio-nav-link"><span>01</span> Personajes</a>
-        <a href="#tab-tierlist" class="studio-nav-link" onclick="document.getElementById('tab-tierlist').click()"><span>02</span> Tier List</a>
-        <a href="#glosario" class="studio-nav-link"><span>03</span> Glosario</a>
-      </nav>
-    </div>
+  <!-- Capa de asteroides (máx. 2) e impacto de meteorito -->
+  <div id="asteroides" aria-hidden="true"></div>
+  <div id="meteorito-fx" aria-hidden="true"></div>
+
+  <!-- Cabecera fija -->
+  <header class="topbar">
+    <button class="brand-btn" data-ir="inicio" aria-label="Volver a Inicio">
+      <img src="./assets/img/logo.jpg" alt="GUÍA✯SGM" id="emblema">
+      <span class="brand-text">
+        <span class="brand-title">GUÍA✯SGM <small class="mono">v2.0</small></span>
+        <span class="brand-handle mono">@sgm_wiki_app</span>
+      </span>
+    </button>
   </header>
 
-  <div class="wrap">
-    <header class="hero" id="hero">
-      <div class="hero-layers" aria-hidden="true">
-        <div class="hero-layer layer-glow" data-depth="0.16"></div>
-        <div class="hero-layer layer-grid" data-depth="0.28"></div>
-        <div class="hero-layer layer-shards" data-depth="0.46">
-          <span class="shard s1"></span>
-          <span class="shard s2"></span>
-          <span class="shard s3"></span>
-          <span class="shard s4"></span>
+  <main>
+    <!-- 1. INICIO -->
+    <section id="inicio" class="vista activa" aria-label="Inicio">
+      <div class="inicio-stage">
+        <div class="inicio-emblem">
+          <img src="./assets/img/logo.jpg" alt="Emblema GUÍA✯SGM">
         </div>
-      </div>
-
-      <div class="hero-layout hero-content" data-depth="-0.08">
-        <div class="hero-main">
-          <div class="editorial-kicker hero-reveal" style="--d:0ms">
-            <span>ARCHIVE // SGM-17</span>
-            <span class="kicker-dot" aria-hidden="true"></span>
-            <span>OFFLINE EDITION</span>
-          </div>
-          <div class="hero-title-row hero-reveal" style="--d:70ms">
-            <svg class="gem" viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M32 58C10 40 4 28 4 20 4 11 11 5 19 5c5 0 10 3 13 8 3-5 8-8 13-8 8 0 15 6 15 15 0 8-6 20-28 38z" fill="#e6194b" stroke="#f5b82e" stroke-width="4" stroke-linejoin="round"/>
-              <path d="M16 14c-4 1-7 5-7 10" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/>
-            </svg>
-            <h1>✯Skullgirls guía✯</h1>
-          </div>
-          <p class="hero-reveal" style="--d:140ms">Guía especializada de sets y estadísticas 100% offline. Elige a tu personaje, identifica el código de color de cada configuración y optimiza tus variantes.</p>
-          <div class="legend hero-reveal" style="--d:210ms" aria-label="Código de colores de sets">
-            <span class="leg-pill red">🔴 Set General (Cualquier variante / Todos los modos)</span>
-            <span class="leg-pill gold">🟡 Set Único (Exclusivo de variante)</span>
-            <span class="leg-pill black">⚫ Función Específica (Utilidad / Brechas)</span>
-          </div>
+        <p class="mono kpi-tag">@sgm_wiki_app // NODO OFFLINE</p>
+        <h1>GUÍA✯SGM</h1>
+        <p class="inicio-sub">Archivo táctico offline de variantes, sets y prioridades por categoría de uso.</p>
+        <div class="inicio-sat-ctrl">
+          <button class="btn sec btn-xs" id="btn-rotar-lote" type="button">Rotar satélites</button>
+          <button class="btn sec btn-xs" id="btn-pausar-orbita" type="button">Pausar órbita</button>
         </div>
-
-        <aside class="hero-index-rail hero-reveal" style="--d:260ms" aria-label="Índice editorial de secciones">
-          <div class="rail-head">ÍNDICE DE ARCHIVO</div>
-          <a href="#pickNav" class="rail-item">
-            <span class="rail-num">01</span>
-            <span class="rail-copy"><strong>Sets por Personaje</strong><small>17 luchadores · 56 cartas · 16 sets</small></span>
-          </a>
-          <a href="#tab-tierlist" class="rail-item" onclick="document.getElementById('tab-tierlist').click()">
-            <span class="rail-num">02</span>
-            <span class="rail-copy"><strong>Tier List de Variantes</strong><small>56 cartas por jerarquía de tier</small></span>
-          </a>
-          <a href="#glosario" class="rail-item">
-            <span class="rail-num">03</span>
-            <span class="rail-copy"><strong>Glosario y Reglas</strong><small>ATQ%, Perfo 42–50%, Recarga</small></span>
-          </a>
-        </aside>
-      </div>
-      <div class="rule hero-reveal" style="--d:320ms" aria-hidden="true">💀</div>
-    </header>
-
-    <div class="view-tabs" role="tablist" aria-label="Secciones de la guía">
-      <button class="tab-btn" id="tab-sets" role="tab" aria-selected="true" data-view="sets">🎭 Sets por Personaje</button>
-      <button class="tab-btn" id="tab-tierlist" role="tab" aria-selected="false" data-view="tierlist">🏆 Tier List</button>
-    </div>
-
-    <section class="filters-bar" aria-label="Buscador y filtros">
-      <div class="search-box">
-        <span class="search-icon" aria-hidden="true">🔎</span>
-        <input type="search" id="searchInput" placeholder="Buscar personaje, variante, stat o movimiento..." autocomplete="off" aria-label="Buscar en la guía">
-      </div>
-      <div class="filter-controls">
-        <label class="filter-field">
-          <span>Elemento</span>
-          <select id="filterElement" aria-label="Filtrar por elemento">
-            <option value="all">Todos</option>
-            <option value="Luz">☀️ Luz</option>
-            <option value="Oscuridad">🌑 Oscuridad</option>
-            <option value="Fuego">🔥 Fuego</option>
-            <option value="Agua">💧 Agua</option>
-            <option value="Aire">🌪️ Aire</option>
-            <option value="Neutral">⭐ Neutral</option>
-          </select>
-        </label>
-        <label class="filter-field">
-          <span>Rareza</span>
-          <select id="filterRarity" aria-label="Filtrar por rareza">
-            <option value="all">Todas</option>
-            <option value="Diamante">💎 Diamante</option>
-            <option value="Oro">🥇 Oro</option>
-            <option value="Plata">🥈 Plata</option>
-            <option value="Bronce">🥉 Bronce</option>
-          </select>
-        </label>
-        <label class="filter-toggle">
-          <input type="checkbox" id="includeUniversal" checked>
-          <span>Incluir Sets Universales</span>
-        </label>
-        <button type="button" id="resetFilters" class="reset-btn">Limpiar</button>
-      </div>
-      <div class="filter-status" id="filterStatus" aria-live="polite"></div>
-    </section>
-
-    <nav class="pick" id="pickNav" aria-label="Elegir personaje">
-      <div class="pick-row" id="pick"></div>
-    </nav>
-
-    <details id="glosario">
-      <summary>¿Cómo leer las estadísticas y colores de los sets?</summary>
-      <div class="gl">
-        <div><b>ATQ %:</b> aumenta el daño base de todos tus golpes, especiales y Blockbusters. Priorízalo al máximo en sets Generales y Únicos.</div>
-        <div><b>Perforación (42% a 50%):</b> ignora la defensa y armadura del rival. El tope del juego es 50%.</div>
-        <div><b>Recarga especial (~45% mín.):</b> con un % negativo, tus movimientos especiales se recargan mucho más rápido.</div>
-        <div><b>Precisión:</b> ayuda a que tus efectos se activen ignorando la Resistencia del oponente (ideal hasta 50%).</div>
-        <div><b>Tasa y Daño crít.:</b> probabilidad de conectar críticos y el daño adicional que infligen (solo en variantes que lo requieren).</div>
-        <div><b>Recarga de relevo:</b> reduce el tiempo de espera para cambiar de luchador o forzar relevos con Outtake.</div>
-        <div class="tip">💡 Recuerda: Los números en verde muestran los bonus clave de la captura y el recuadro con borde dorado marca el enfoque distintivo del set.</div>
-      </div>
-    </details>
-
-    <section id="rosterEntry" class="roster-entry" aria-label="Entrada de personajes disponibles"></section>
-    <section id="charIntroPanel" class="char-intro-panel" hidden aria-live="polite"></section>
-
-    <main id="main" aria-live="polite"></main>
-    <section id="tierlistView" class="tierlist-view" hidden aria-live="polite"></section>
-
-    <section class="bottom-notice">
-      <h3>📋 Notas Clave y Reglas de Optimización</h3>
-      <div class="bottom-notice-grid">
-        <div>
-          <b>⚡ Enfoque principal (Brechas):</b> Diseñado para el modo Brechas. Los <span class="hl-red">Sets Generales (Rojos)</span> son todoterreno y rinden excelente en cualquier otro modo (PP, Reinos, Historia).
-        </div>
-        <div>
-          <b>📊 Regla de Estadísticas:</b> En sets Generales y Únicos busca el mayor <b>ATQ%</b> posible. Mantén la <b>Perforación entre 42% y 50%</b>, y la <b>Recarga Especial en un mínimo de ~45%</b>.
+        <div class="inicio-actions">
+          <button data-ir="catalogo" class="btn" id="btn-entrar">Entrar al Catálogo</button>
+          <button data-ir="tierlist" class="btn sec" id="btn-ver-tierlist-nav">Tier List</button>
         </div>
       </div>
     </section>
 
-    <footer>✯Skullgirls guía✯ · Creada por BN4 YUNO para la comunidad de Skullgirls Mobile.</footer>
+    <!-- 2. CATÁLOGO -->
+    <section id="catalogo" class="vista" aria-label="Catálogo">
+      <div class="sec-head">
+        <div>
+          <p class="mono kpi-tag">CATÁLOGO // 5 CATEGORÍAS DE USO</p>
+          <h2>Archivo de Variantes</h2>
+        </div>
+        <button class="btn sec btn-sm" id="btn-ver-tierlist" type="button">Ref. Tier List</button>
+      </div>
+
+      <div class="pills-row" id="catalogo-modo" aria-label="Modo de catálogo">
+        <button type="button" data-catmodo="variantes" aria-pressed="true">Variantes (78)</button>
+        <button type="button" data-catmodo="pendientes" aria-pressed="false">Pendientes (50)</button>
+      </div>
+
+      <div id="cat-vista-variantes">
+        <div class="search-wrap">
+          <input type="search" id="buscador" placeholder="Buscar variante, código VAR-XXX o personaje..." aria-label="Buscar variantes">
+        </div>
+
+        <!-- Doble fila de píldoras -->
+        <div class="pills-row" id="filtros-uso" aria-label="Filtrar por categoría de uso"></div>
+        <div class="pills-row" id="filtros-rareza" aria-label="Filtrar por rareza"></div>
+
+        <!-- Grid de roster base orbital (se oculta al buscar para priorizar variantes) -->
+        <div id="cat-roster-bloque">
+          <div class="sub-head">
+            <h3>Roster Base <span class="mono" id="roster-count"></span></h3>
+            <button class="btn sec btn-xs" id="btn-limpiar-char" type="button" hidden>Todos</button>
+          </div>
+          <div class="roster-orbital">
+            <div class="roster-grid" id="roster-grid"></div>
+          </div>
+        </div>
+
+        <!-- Lista de variantes -->
+        <div class="sub-head">
+          <h3>Variantes <span class="mono" id="var-count"></span></h3>
+        </div>
+        <div class="variantes-grid" id="variantes-grid"></div>
+      </div>
+
+      <div id="cat-vista-pendientes" hidden>
+        <div class="sub-head">
+          <h3>Capturas de Sets Pendientes <span class="mono" id="pend-sets-count"></span></h3>
+        </div>
+        <p class="muted" style="margin-bottom:12px">Capturas locales pendientes de asignación a variante/personaje. Toca cualquiera para ampliar.</p>
+        <div class="pend-sets-grid" id="pend-sets-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. TIER LIST DE PERSONAJES -->
+    <section id="tierlist" class="vista" aria-label="Tier List de Personajes">
+      <div class="sec-head">
+        <div>
+          <p class="mono kpi-tag">CLASIFICACIÓN // POR ROL Y PERSONAJE</p>
+          <h2>Tier List de Personajes</h2>
+        </div>
+        <button class="btn sec btn-sm" id="btn-tier-img" type="button">Mapa Visual</button>
+      </div>
+
+      <div class="pills-row" id="tier-filtros-rol" aria-label="Filtrar Tier List por rol"></div>
+      <div class="search-wrap" style="display:grid;gap:8px">
+        <input type="search" id="tier-buscador" placeholder="Buscar en Tier List (ej. rey de las bestias, rayo azul)..." aria-label="Buscar en Tier List">
+        <select id="tier-filtro-char" aria-label="Filtrar Tier List por personaje" style="width:100%;padding:0 12px;background:var(--sup);color:var(--crema);border:var(--borde)">
+          <option value="Todos">Todos los personajes (17)</option>
+        </select>
+      </div>
+
+      <div id="tierlist-grupos"></div>
+    </section>
+
+    <!-- 4. FICHA -->
+    <section id="ficha" class="vista" aria-label="Ficha de variante">
+      <div class="ficha-hero panel">
+        <button class="ficha-thumb" id="f-zoom-btn" type="button" aria-label="Ampliar imagen de variante">
+          <img id="f-img" src="./assets/img/logo.jpg" alt="Retrato de variante">
+          <span class="zoom-hint mono">ZOOM</span>
+        </button>
+        <div class="ficha-meta">
+          <p class="mono codigo" id="f-codigo">VAR-001 // PERSONAJE</p>
+          <h2 id="f-nombre">Selecciona una variante</h2>
+          <div class="ficha-tags" id="f-tags"></div>
+        </div>
+      </div>
+
+      <div class="resumen-grid">
+        <div class="stat-box panel">
+          <span class="mono label">ATK</span>
+          <strong class="mono" id="f-atk">Pendiente</strong>
+        </div>
+        <div class="stat-box panel">
+          <span class="mono label">HP</span>
+          <strong class="mono" id="f-hp">Pendiente</strong>
+        </div>
+        <div class="stat-box panel">
+          <span class="mono label">PODER</span>
+          <strong class="mono" id="f-poder">Pendiente</strong>
+        </div>
+      </div>
+
+      <div class="pills-row" role="tablist" aria-label="Pestañas de ficha">
+        <button role="tab" data-tab="stats" aria-selected="true">Stats</button>
+        <button role="tab" data-tab="sets" aria-selected="false">Sets</button>
+        <button role="tab" data-tab="cartel" aria-selected="false">Cartel</button>
+      </div>
+
+      <div id="f-panel" role="tabpanel"></div>
+
+      <article class="panel">
+        <h3>Habilidad Estrella</h3>
+        <p id="f-estrella" class="muted">Pendiente</p>
+      </article>
+
+      <article class="panel">
+        <h3>Prioridades y Objetivo</h3>
+        <div id="f-prioridades" class="prio-list"></div>
+      </article>
+    </section>
+
+    <!-- 4. CALCULADORA -->
+    <section id="calculadora" class="vista" aria-label="Calculadora de build">
+      <div class="sec-head">
+        <div>
+          <p class="mono kpi-tag">SIMULADOR // RANURAS 1–5</p>
+          <h2>Calculadora de Build</h2>
+        </div>
+      </div>
+
+      <div class="panel calc-totals" id="calc-totals">
+        <div class="calc-total-head">
+          <h3>Totales de Ranuras</h3>
+          <span class="mono codigo" id="calc-slots-badge">0 / 5 ACTIVAS</span>
+        </div>
+        <p class="mono codigo" id="calc-active-info" style="margin-top:6px"></p>
+        <div id="calc-totals-grid" class="prio-list"></div>
+      </div>
+
+      <div class="acciones">
+        <button class="btn sec btn-sm" id="btn-cargar-ficha" type="button">Usar Ficha activa</button>
+        <button class="btn sec btn-sm" id="btn-plantilla-base" type="button">Plantilla base</button>
+      </div>
+
+      <div id="calc-slots" class="calc-slots"></div>
+
+      <div class="acciones">
+        <button class="btn sec" id="btn-add-slot" type="button">+ Ranura</button>
+        <button class="btn sec" id="btn-reiniciar" type="button">Reiniciar</button>
+        <button class="btn" id="btn-guardar-build" type="button">Guardar build</button>
+      </div>
+
+      <div class="panel" id="calc-saved-panel">
+        <h3>Builds Guardadas <span class="mono" id="saved-count"></span></h3>
+        <div id="calc-saved-list" class="saved-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Barra inferior fija de 5 secciones -->
+  <nav aria-label="Navegación principal">
+    <button data-ir="inicio" aria-current="page">Inicio</button>
+    <button data-ir="catalogo">Catálogo</button>
+    <button data-ir="tierlist">Tier List</button>
+    <button data-ir="ficha">Ficha</button>
+    <button data-ir="calculadora">Calc</button>
+  </nav>
+
+  <!-- Modal Zoom de imagen -->
+  <div id="zoom-modal" class="zoom-modal" hidden role="dialog" aria-modal="true" aria-label="Vista previa ampliada">
+    <button class="zoom-close btn sec" id="zoom-close" type="button">Cerrar ✕</button>
+    <img id="zoom-img" src="" alt="Vista previa">
+    <p class="mono zoom-cap" id="zoom-cap"></p>
   </div>
 
-  <dialog id="detailDialog" class="detail-dialog" aria-label="Detalle de variante o set">
-    <div class="detail-backdrop" id="detailBackdrop"></div>
-    <div class="detail-shell">
-      <button class="x" id="detailClose" aria-label="Cerrar detalle">✕</button>
-      <article class="detail-sheet" id="detailSheet">
-        <div class="detail-media" id="detailMedia" hidden>
-          <img id="detailImg" alt="">
-          <span class="detail-zoom-hint">🔍 Toca la captura para acercar / alejar</span>
-        </div>
-        <div class="detail-body" id="detailBody"></div>
-      </article>
-    </div>
-  </dialog>
-
-  <script src="app.js" defer></script>
+  <script src="./js/nucleo.js"></script>
+  <script src="./js/app.js"></script>
 </body>
 </html>
